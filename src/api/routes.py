@@ -7,7 +7,9 @@ from api.utils import generate_sitemap, APIException
 from flask_cors import CORS
 
 api = Blueprint('api', __name__)
-
+<Route element = { < Signup / >} path = "/signup" / >
+<Route element = { < Login / >} path = "/login" / >
+<Route element = { < Private / >} path = "/private" / >
 # Allow CORS requests to this API
 CORS(api)
 
